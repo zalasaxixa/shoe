@@ -1,0 +1,572 @@
+:root {
+  --primary: #7c0a02;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  outline: none;
+  text-decoration: none;
+  border: none;
+  box-sizing: border-box;
+  top: 0;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: absolute;
+  border-radius: 0.5rem;
+}
+
+.navbar-nav {
+  font-size: 1.8rem;
+  cursor: pointer;
+  margin-top: 25px;
+  margin-bottom: 25px;
+  margin-left: 600px;
+}
+
+.navbar-nav a {
+  padding-right: 4rem;
+  font-family: "Inter";
+  font-weight: 400;
+  color: white;
+}
+
+.navbar-nav a:hover {
+  color: blanchedalmond;
+}
+
+.Logo {
+  padding: 4rem;
+  font-size: 3.5rem;
+  font-family: "Newsreader";
+  font-weight: 500;
+  margin-left: 5rem;
+}
+
+.Logo a {
+  color: blanchedalmond;
+}
+
+.text {
+  color: black;
+  font-size: 15px;
+  padding: 8px 12px;
+  position: absolute;
+  align-items: center;
+  margin-top: 700px;
+  justify-content: center;
+  width: 100%;
+  text-align: center;
+  font-weight: 700;
+}
+
+.text h1 {
+  justify-content: center;
+  text-align: center;
+  flex-wrap: wrap;
+  font-size: 6rem;
+  font-family: "newsreader";
+  line-height: 8rem;
+  font-weight: 400;
+}
+
+.img-user {
+  mask-image: linear-gradient(rgba(0, 0, 0, 1) 90%, rgba(0, 0, 0, 0));
+}
+
+.spesial {
+  font-size: 2rem;
+  color: #ffff;
+  font-family: "inter";
+  justify-content: center;
+  text-align: center;
+  margin-top: 40px;
+}
+
+#menu-btn {
+  display: none;
+}
+
+.spesial a {
+  color: #c9c1c1;
+  background-color: var(--primary);
+  border-radius: 15px;
+}
+
+.img-shoes p {
+  font-size: 15px;
+  margin-right: 750px;
+  padding-bottom: 100px;
+  padding-top: 10px;
+}
+
+.info-text {
+  font-size:20px;
+  text-align: justify;
+  margin-top: 100px;
+}
+
+.info-text .float {
+  justify-content: center;
+  text-align: center;
+  font-size: 3rem;
+  font-weight: 700;
+  padding: 2rem;
+}
+
+.info-text p {
+  text-align: justify;
+  justify-content: center;
+}
+
+/* laptop */
+@media (max-width: 1300px) {
+  html {
+    font-size: 50%;
+  }
+
+  .text {
+    margin-top: 200px;
+  }
+
+  .img-mobile img {
+    max-width: 100%;
+  }
+}
+
+/* Tablet */
+@media (max-width: 990px), (min-width: 100px) {
+  html {
+    font-size: 50%;
+  }
+
+  .text {
+    margin-top: 300px;
+  }
+
+  .spesial a {
+    padding: 15px;
+  }
+}
+
+/* mobile */
+@media (max-width: 450px) {
+  html {
+    font-size: 45%;
+  }
+
+  #menu-btn {
+    display: inline-block;
+    color: white ;
+    margin-left: 40px;
+  }
+
+  .feather {
+    width: 20px;
+  }
+  .navbar .Logo {
+    margin-left: 5px;
+    font-size: 30px;
+  }
+  .navbar .navbar-nav {
+    position: absolute;
+    top: 50%;
+    right: 100%;
+    background-color: grey;
+    width: 40rem;
+    height: 200vh;
+    transition: 0.3s;
+    display: block;
+    margin: 10px;
+
+  }
+
+  .navbar .navbar-nav.active {
+    right: 0;
+  }
+
+  .navbar .navbar-nav a {
+    color: white;
+    margin: 2.5rem;
+    margin-left: 50px;
+    padding: 0.5rem;
+    font-size: 2rem;
+    display: block;
+  }
+}
+
+/* .moving-text 
+      display: inline-block;
+      white-space: nowrap;
+      animation: move 5s linear infinite;
+    }
+
+    @keyframes move {
+      from {
+        transform: translateX(100%);
+      }
+      to {
+        transform: translateX(-100%);
+      }
+    } */
+
+/* Text Glitch (Grunge) Effect by igniel.com */
+.ignielGlitch {
+  color: white;
+  position: relative;
+  animation: ignielGlitch1 2.5s infinite;
+  -moz-animation: ignielGlitch1 2.5s infinite;
+  -webkit-animation: ignielGlitch1 2.5s infinite;
+  -o-animation: ignielGlitch1 2.5s infinite;
+}
+.ignielGlitch:before,
+.ignielGlitch:after {
+  content: attr(data-text);
+  position: absolute;
+  left: 0px;
+  right: 0px;
+  top: 0px;
+  bottom: 0px;
+}
+.ignielGlitch:before {
+  color: #000;
+  animation: ignielGlitch2 2.5s infinite;
+  -moz-animation: ignielGlitch2 2.5s infinite;
+  -webkit-animation: ignielGlitch2 2.5s infinite;
+  -o-animation: ignielGlitch2 2.5s infinite;
+}
+.ignielGlitch:after {
+  color: #000;
+  animation: ignielGlitch3 2.5s infinite;
+  -moz-animation: ignielGlitch3 2.5s infinite;
+  -webkit-animation: ignielGlitch3 2.5s infinite;
+  -o-animation: ignielGlitch3 2.5s infinite;
+}
+@keyframes ignielGlitch1 {
+  0% {
+    transform: none;
+    opacity: 1;
+  }
+  7% {
+    transform: skew(-0.5deg, -0.9deg);
+    opacity: 0.75;
+  }
+  10% {
+    transform: none;
+    opacity: 1;
+  }
+  27% {
+    transform: none;
+    opacity: 1;
+  }
+  30% {
+    transform: skew(0.8deg, -0.1deg);
+    opacity: 0.75;
+  }
+  35% {
+    transform: none;
+    opacity: 1;
+  }
+  52% {
+    transform: none;
+    opacity: 1;
+  }
+  55% {
+    transform: skew(-1deg, 0.2deg);
+    opacity: 0.75;
+  }
+  50% {
+    transform: none;
+    opacity: 1;
+  }
+  72% {
+    transform: none;
+    opacity: 1;
+  }
+  75% {
+    transform: skew(0.4deg, 1deg);
+    opacity: 0.75;
+  }
+  80% {
+    transform: none;
+    opacity: 1;
+  }
+  100% {
+    transform: none;
+    opacity: 1;
+  }
+}
+@-webkit-keyframes ignielGlitch1 {
+  0% {
+    transform: none;
+    opacity: 1;
+  }
+  7% {
+    transform: skew(-0.5deg, -0.9deg);
+    opacity: 0.75;
+  }
+  10% {
+    transform: none;
+    opacity: 1;
+  }
+  27% {
+    transform: none;
+    opacity: 1;
+  }
+  30% {
+    transform: skew(0.8deg, -0.1deg);
+    opacity: 0.75;
+  }
+  35% {
+    transform: none;
+    opacity: 1;
+  }
+  52% {
+    transform: none;
+    opacity: 1;
+  }
+  55% {
+    transform: skew(-1deg, 0.2deg);
+    opacity: 0.75;
+  }
+  50% {
+    transform: none;
+    opacity: 1;
+  }
+  72% {
+    transform: none;
+    opacity: 1;
+  }
+  75% {
+    transform: skew(0.4deg, 1deg);
+    opacity: 0.75;
+  }
+  80% {
+    transform: none;
+    opacity: 1;
+  }
+  100% {
+    transform: none;
+    opacity: 1;
+  }
+}
+@keyframes ignielGlitch2 {
+  0% {
+    transform: none;
+    opacity: 0.25;
+  }
+  7% {
+    transform: translate(-2px, -3px);
+    opacity: 0.5;
+  }
+  10% {
+    transform: none;
+    opacity: 0.25;
+  }
+  27% {
+    transform: none;
+    opacity: 0.25;
+  }
+  30% {
+    transform: translate(-5px, -2px);
+    opacity: 0.5;
+  }
+  35% {
+    transform: none;
+    opacity: 0.25;
+  }
+  52% {
+    transform: none;
+    opacity: 0.25;
+  }
+  55% {
+    transform: translate(-5px, -1px);
+    opacity: 0.5;
+  }
+  50% {
+    transform: none;
+    opacity: 0.25;
+  }
+  72% {
+    transform: none;
+    opacity: 0.25;
+  }
+  75% {
+    transform: translate(-2px, -6px);
+    opacity: 0.5;
+  }
+  80% {
+    transform: none;
+    opacity: 0.25;
+  }
+  100% {
+    transform: none;
+    opacity: 0.25;
+  }
+}
+@-webkit-keyframes ignielGlitch2 {
+  0% {
+    transform: none;
+    opacity: 0.25;
+  }
+  7% {
+    transform: translate(-2px, -3px);
+    opacity: 0.5;
+  }
+  10% {
+    transform: none;
+    opacity: 0.25;
+  }
+  27% {
+    transform: none;
+    opacity: 0.25;
+  }
+  30% {
+    transform: translate(-5px, -2px);
+    opacity: 0.5;
+  }
+  35% {
+    transform: none;
+    opacity: 0.25;
+  }
+  52% {
+    transform: none;
+    opacity: 0.25;
+  }
+  55% {
+    transform: translate(-5px, -1px);
+    opacity: 0.5;
+  }
+  50% {
+    transform: none;
+    opacity: 0.25;
+  }
+  72% {
+    transform: none;
+    opacity: 0.25;
+  }
+  75% {
+    transform: translate(-2px, -6px);
+    opacity: 0.5;
+  }
+  80% {
+    transform: none;
+    opacity: 0.25;
+  }
+  100% {
+    transform: none;
+    opacity: 0.25;
+  }
+}
+@keyframes ignielGlitch3 {
+  0% {
+    transform: none;
+    opacity: 0.25;
+  }
+  7% {
+    transform: translate(2px, 3px);
+    opacity: 0.5;
+  }
+  10% {
+    transform: none;
+    opacity: 0.25;
+  }
+  27% {
+    transform: none;
+    opacity: 0.25;
+  }
+  30% {
+    transform: translate(5px, 2px);
+    opacity: 0.5;
+  }
+  35% {
+    transform: none;
+    opacity: 0.25;
+  }
+  52% {
+    transform: none;
+    opacity: 0.25;
+  }
+  55% {
+    transform: translate(5px, 1px);
+    opacity: 0.5;
+  }
+  50% {
+    transform: none;
+    opacity: 0.25;
+  }
+  72% {
+    transform: none;
+    opacity: 0.25;
+  }
+  75% {
+    transform: translate(2px, 6px);
+    opacity: 0.5;
+  }
+  80% {
+    transform: none;
+    opacity: 0.25;
+  }
+  100% {
+    transform: none;
+    opacity: 0.25;
+  }
+}
+@-webkit-keyframes ignielGlitch3 {
+  0% {
+    transform: none;
+    opacity: 0.25;
+  }
+  7% {
+    transform: translate(2px, 3px);
+    opacity: 0.5;
+  }
+  10% {
+    transform: none;
+    opacity: 0.25;
+  }
+  27% {
+    transform: none;
+    opacity: 0.25;
+  }
+  30% {
+    transform: translate(5px, 2px);
+    opacity: 0.5;
+  }
+  35% {
+    transform: none;
+    opacity: 0.25;
+  }
+  52% {
+    transform: none;
+    opacity: 0.25;
+  }
+  55% {
+    transform: translate(5px, 1px);
+    opacity: 0.5;
+  }
+  50% {
+    transform: none;
+    opacity: 0.25;
+  }
+  72% {
+    transform: none;
+    opacity: 0.25;
+  }
+  75% {
+    transform: translate(2px, 6px);
+    opacity: 0.5;
+  }
+  80% {
+    transform: none;
+    opacity: 0.25;
+  }
+  100% {
+    transform: none;
+    opacity: 0.25;
+  }
+}
